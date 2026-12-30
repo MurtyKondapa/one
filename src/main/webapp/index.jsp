@@ -1016,7 +1016,7 @@ footer{padding:46px 0 30px}
       <div class="hero-panel">
         <div class="hero-copy">
           <span class="eyebrow"><i class="fa-solid fa-sparkles"></i> The Good Things Edit · 2026</span>
-          <h1>Find your<br>next <span>favourite.</span></h1>
+          <h1>Find your<br>next <span>favourite..</span></h1>
           <p>Thoughtful finds, everyday icons, and little luxuries. Explore a curated collection designed to bring quiet elegance to the everyday.</p>
           <div class="hero-actions">
             <a class="btn primary" href="#products">Explore collection <i class="fa-solid fa-arrow-right"></i></a>
