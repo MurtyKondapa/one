@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f8f7f4">
+<meta name="theme-color" content="#fcfcfc">
 <title>NexusShop — Discover your next favourite</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,48 +11,48 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <style>
 :root{
-  --bg:#f8f7f4;
+  --bg:#fcfcfc;
   --surface:#ffffff;
-  --surface-2:#f0eee9;
-  --ink:#1a1d20;
-  --muted:#666c75;
-  --line:#e4e0d8;
-  --brand:#2c5545;
-  --brand-dark:#214235;
-  --brand-soft:rgba(44,85,69,.09);
-  --brand-ring:rgba(44,85,69,.16);
-  --brand-glow:rgba(44,85,69,.28);
-  --gold:#b89f7d;
-  --gold-soft:rgba(184,159,125,.16);
-  --header-bg:rgba(248,247,244,.86);
-  --marquee-bg:#161a1d;
+  --surface-2:#f3f2ef;
+  --ink:#131c2e;
+  --muted:#4a607a;
+  --line:#e3e1dc;
+  --brand:#131c2e;
+  --brand-dark:#0b1220;
+  --brand-soft:rgba(19,28,46,.07);
+  --brand-ring:rgba(19,28,46,.14);
+  --brand-glow:rgba(19,28,46,.22);
+  --gold:#b8975a;
+  --gold-soft:rgba(184,151,90,.14);
+  --header-bg:rgba(252,252,252,.88);
+  --marquee-bg:#131c2e;
   --max:1280px;
   --ease:cubic-bezier(.22,1,.36,1);
-  --shadow-sm:0 4px 16px rgba(26,29,32,.04);
-  --shadow-md:0 16px 40px rgba(26,29,32,.07);
-  --shadow-lg:0 26px 60px rgba(26,29,32,.11);
+  --shadow-sm:0 4px 16px rgba(19,28,46,.04);
+  --shadow-md:0 16px 40px rgba(19,28,46,.07);
+  --shadow-lg:0 26px 60px rgba(19,28,46,.11);
   color-scheme:light;
 }
 html[data-theme="dark"]{
   color-scheme:dark;
-  --bg:#0e1111;
-  --surface:#161a1d;
-  --surface-2:#1f2428;
-  --ink:#f0f2f2;
-  --muted:#9aa3a8;
-  --line:#282e33;
-  --brand:#6da38e;
-  --brand-dark:#5c917d;
-  --brand-soft:rgba(109,163,142,.13);
-  --brand-ring:rgba(109,163,142,.22);
-  --brand-glow:rgba(109,163,142,.24);
-  --gold:#cbb697;
-  --gold-soft:rgba(203,182,151,.14);
-  --header-bg:rgba(14,17,17,.86);
-  --marquee-bg:#0a0c0d;
-  --shadow-sm:0 4px 16px rgba(0,0,0,.28);
-  --shadow-md:0 16px 40px rgba(0,0,0,.38);
-  --shadow-lg:0 26px 60px rgba(0,0,0,.52);
+  --bg:#0b101a;
+  --surface:#121926;
+  --surface-2:#1a2335;
+  --ink:#e9edf2;
+  --muted:#8e9db0;
+  --line:#232f44;
+  --brand:#d1b278;
+  --brand-dark:#c2a163;
+  --brand-soft:rgba(209,178,120,.12);
+  --brand-ring:rgba(209,178,120,.22);
+  --brand-glow:rgba(209,178,120,.24);
+  --gold:#d1b278;
+  --gold-soft:rgba(209,178,120,.14);
+  --header-bg:rgba(11,16,26,.88);
+  --marquee-bg:#070a11;
+  --shadow-sm:0 4px 16px rgba(0,0,0,.3);
+  --shadow-md:0 16px 40px rgba(0,0,0,.42);
+  --shadow-lg:0 26px 60px rgba(0,0,0,.55);
 }
 
 *{box-sizing:border-box}
@@ -779,9 +779,9 @@ html[data-theme="dark"] .quick-add:hover{color:#0e1111}
 
 /* Newsletter Section */
 .newsletter{
-  background:linear-gradient(135deg,#1d2b26 0%,#161a1d 100%);
-  color:#f2f1ed;
-  border:1px solid rgba(255,255,255,.07);
+  background:linear-gradient(135deg,#131c2e 0%,#0b101a 100%);
+  color:#e9edf2;
+  border:1px solid rgba(209,178,120,.18);
   border-radius:28px;
   padding:52px 6%;
   display:flex;
@@ -790,27 +790,27 @@ html[data-theme="dark"] .quick-add:hover{color:#0e1111}
   gap:30px;
   box-shadow:var(--shadow-lg);
 }
-.newsletter .kicker{color:#d9c7ad}
+.newsletter .kicker{color:#d1b278}
 .newsletter h2{font-size:32px;font-weight:800;letter-spacing:-.025em;margin:7px 0}
-.newsletter p{font-size:13px;color:rgba(242,241,237,.72);margin:0}
+.newsletter p{font-size:13px;color:rgba(233,237,242,.72);margin:0}
 .newsletter form{display:flex;gap:10px;width:min(450px,100%)}
 .newsletter input{
   min-width:0;
   flex:1;
-  border:1px solid rgba(255,255,255,.16);
+  border:1px solid rgba(233,237,242,.18);
   border-radius:999px;
-  background:rgba(255,255,255,.07);
+  background:rgba(255,255,255,.06);
   padding:13px 20px;
   color:#fff;
   font-size:12px;
   outline:0;
   transition:.2s;
 }
-.newsletter input::placeholder{color:rgba(242,241,237,.5)}
-.newsletter input:focus{border-color:#d9c7ad;background:rgba(255,255,255,.11)}
-.message{font-size:11.5px;color:#a3ccb9;margin-top:9px;min-height:16px}
-
-/* Footer */
+.newsletter input::placeholder{color:rgba(233,237,242,.5)}
+.newsletter input:focus{border-color:#d1b278;background:rgba(255,255,255,.1)}
+.newsletter .btn.primary{background:#d1b278;color:#0b101a;box-shadow:0 12px 26px rgba(209,178,120,.24)}
+.newsletter .btn.primary:hover{background:#c2a163}
+.message{font-size:11.5px;color:#d1b278;margin-top:9px;min-height:16px}
 footer{padding:46px 0 30px}
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:34px;padding-bottom:34px}
 .footer-about p{font-size:12px;color:var(--muted);max-width:290px;line-height:1.75;margin-top:14px}
@@ -1573,7 +1573,7 @@ function applyTheme(t){
   document.documentElement.dataset.theme = t;
   const dark = t === "dark";
   themeToggle.innerHTML = `<i class="fa-solid ${dark ? "fa-sun" : "fa-moon"}"></i>`;
-  document.querySelector('meta[name="theme-color"]').content = dark ? "#0e1111" : "#f8f7f4";
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#0b101a" : "#fcfcfc";
 }
 applyTheme(initialTheme);
 themeToggle.addEventListener("click", () => {
